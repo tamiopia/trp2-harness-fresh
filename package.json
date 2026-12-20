@@ -1,0 +1,25 @@
+{
+  "name": "trp2-halden-practice",
+  "private": true,
+  "type": "module",
+  "description": "Local practice kit for TRP2 Week 2: a fake Sim Hours world and a Factory contract v1 front door.",
+  "scripts": {
+    "world": "node local-sim/world.mjs",
+    "world:real": "node local-sim/world-real.mjs",
+    "world:ai": "node local-sim/world-ai.mjs",
+    "ai:shift": "node local-sim/ai-shift.mjs",
+    "harness": "node harness/server.mjs",
+    "probe": "node local-sim/simhours.mjs probe",
+    "run": "node local-sim/simhours.mjs run",
+    "examples": "node local-sim/simhours.mjs examples",
+    "test": "node local-sim/simhours.mjs probe && node local-sim/simhours.mjs examples",
+    "exam:init": "node local-sim/simhours-self.mjs init",
+    "exam:contract": "node local-sim/simhours-self.mjs contract",
+    "exam:start": "node local-sim/simhours-self.mjs start",
+    "exam:shift": "node local-sim/simhours-self.mjs shift",
+    "exam:change": "node local-sim/simhours-self.mjs change",
+    "exam:grade": "node local-sim/simhours-self.mjs grade",
+    "exam:submit": "node local-sim/simhours-self.mjs submit",
+    "telegram": "node telegram-bot.mjs"
+  }
+}
